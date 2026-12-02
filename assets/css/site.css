@@ -1081,6 +1081,6 @@ body{background:var(--bg);color:var(--text)}
 @media (max-width:1180px) and (min-width:601px){.hmc__grid{grid-template-columns:1fr}.hmc__media{grid-template-columns:minmax(260px,.7fr) 1fr}}
 .hmc,.hpill,.meet{overflow-x:clip}
 .research__diss{margin-top:16px;font-size:11.5px;letter-spacing:.04em;color:var(--muted);line-height:1.6}
-.research__diss i{font-family:var(--serif,inherit);font-style:italic;letter-spacing:0;font-size:14px;color:var(--green)}
+.research__diss i{text-transform:none;font-family:var(--serif,inherit);font-style:italic;letter-spacing:0;font-size:14px;color:var(--green)}
 .pol figcaption b a{color:inherit;text-decoration:underline;text-decoration-color:rgba(var(--gold-rgb),.6);text-underline-offset:3px}
 .bio__text a{color:var(--green);text-decoration:underline;text-decoration-color:rgba(var(--gold-rgb),.6);text-underline-offset:3px}
